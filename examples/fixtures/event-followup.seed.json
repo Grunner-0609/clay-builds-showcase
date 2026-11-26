@@ -1,0 +1,238 @@
+{
+  "description": "Event Follow-up seed. All companies, people and the event are fictional; domains use .example. Fit rules match Signal Radar v2 so the tables can be merged later.",
+  "event": "Bath Paid Search Summit (placeholder)",
+  "headcount": {
+    "min": 5,
+    "max": 200
+  },
+  "targetSectors": [
+    "E-commerce",
+    "Retail",
+    "Finance",
+    "B2B SaaS",
+    "Travel",
+    "Hospitality",
+    "Leisure",
+    "Education",
+    "Healthcare",
+    "Property",
+    "Professional services",
+    "Home and local services"
+  ],
+  "sessions": [
+    {
+      "name": "Brand defence on Google",
+      "angle": "keeping their own brand searches from going to competitors"
+    },
+    {
+      "name": "Getting more from a small ads budget",
+      "angle": "getting more reach from a modest paid search budget"
+    },
+    {
+      "name": "Measuring paid search properly",
+      "angle": "knowing which paid search spend actually brings in enquiries"
+    },
+    {
+      "name": "AI and the changing results page",
+      "angle": "keeping paid search effective as Google's results page changes"
+    }
+  ],
+  "lowFeedbackAtOrBelow": 2,
+  "lowFeedbackNote": "Low feedback: read their comments before replying",
+  "stakeholder": {
+    "bands": [
+      {
+        "below": 20,
+        "role": "Founder or owner"
+      },
+      {
+        "below": 50,
+        "role": "Owner or marketing manager"
+      },
+      {
+        "below": 100000,
+        "role": "Head of marketing"
+      }
+    ]
+  },
+  "rows": [
+    {
+      "Company": "Bath Dental Practice (placeholder 01)",
+      "Domain": "placeholder-bath-dental.example",
+      "Sector": "Healthcare",
+      "UK HQ": true,
+      "Headcount": 18,
+      "Existing client": false,
+      "Opted out": false,
+      "Registrant name": "Registrant (placeholder 01)",
+      "Job title": "Practice owner",
+      "Session registered": "Brand defence on Google",
+      "Attended": true,
+      "Sessions attended": "Brand defence on Google, Measuring paid search properly",
+      "Questions asked": 2,
+      "Feedback score": 5
+    },
+    {
+      "Company": "Bath Furniture Store (placeholder 02)",
+      "Domain": "placeholder-bath-furniture.example",
+      "Sector": "Retail",
+      "UK HQ": true,
+      "Headcount": 45,
+      "Existing client": false,
+      "Opted out": false,
+      "Registrant name": "Registrant (placeholder 02)",
+      "Job title": "Marketing manager",
+      "Session registered": "Getting more from a small ads budget",
+      "Attended": true,
+      "Sessions attended": "Getting more from a small ads budget",
+      "Questions asked": 0,
+      "Feedback score": 4
+    },
+    {
+      "Company": "Bath Travel Co (placeholder 03)",
+      "Domain": "placeholder-bath-travel.example",
+      "Sector": "Travel",
+      "UK HQ": true,
+      "Headcount": 120,
+      "Existing client": false,
+      "Opted out": false,
+      "Registrant name": "Registrant (placeholder 03)",
+      "Job title": "Head of digital",
+      "Session registered": "AI and the changing results page",
+      "Attended": false
+    },
+    {
+      "Company": "Bath Law Partners (placeholder 04)",
+      "Domain": "placeholder-bath-law.example",
+      "Sector": "Professional services",
+      "UK HQ": true,
+      "Headcount": 70,
+      "Existing client": true,
+      "Opted out": false,
+      "Registrant name": "Registrant (placeholder 04)",
+      "Job title": "Marketing lead",
+      "Session registered": "Measuring paid search properly",
+      "Attended": true,
+      "Sessions attended": "Measuring paid search properly",
+      "Questions asked": 1,
+      "Feedback score": 5
+    },
+    {
+      "Company": "Bath Digital Agency (placeholder 05)",
+      "Domain": "placeholder-bath-agency.example",
+      "Sector": "Marketing agency",
+      "UK HQ": true,
+      "Headcount": 10,
+      "Existing client": false,
+      "Opted out": false,
+      "Registrant name": "Registrant (placeholder 05)",
+      "Job title": "Director",
+      "Session registered": "Brand defence on Google",
+      "Attended": true,
+      "Sessions attended": "Brand defence on Google",
+      "Questions asked": 1,
+      "Feedback score": 3
+    },
+    {
+      "Company": "Bath Yoga Studio (placeholder 06)",
+      "Domain": "placeholder-bath-yoga.example",
+      "Sector": "Leisure",
+      "UK HQ": true,
+      "Headcount": 4,
+      "Existing client": false,
+      "Opted out": false,
+      "Registrant name": "Registrant (placeholder 06)",
+      "Job title": "Owner",
+      "Session registered": "Getting more from a small ads budget",
+      "Attended": true,
+      "Sessions attended": "Getting more from a small ads budget",
+      "Questions asked": 0,
+      "Feedback score": 4
+    },
+    {
+      "Company": "Bath Holiday Cottages (placeholder 07)",
+      "Domain": "placeholder-bath-cottages.example",
+      "Sector": "Hospitality",
+      "UK HQ": true,
+      "Headcount": 30,
+      "Existing client": false,
+      "Opted out": false,
+      "Registrant name": "Registrant (placeholder 07)",
+      "Job title": "Bookings and marketing manager",
+      "Session registered": "Measuring paid search properly",
+      "Attended": true,
+      "Sessions attended": "Measuring paid search properly",
+      "Questions asked": 1,
+      "Feedback score": 2
+    },
+    {
+      "Company": "Bath Online Tea Shop (placeholder 08)",
+      "Domain": "placeholder-bath-tea.example",
+      "Sector": "E-commerce",
+      "UK HQ": true,
+      "Headcount": 22,
+      "Existing client": false,
+      "Opted out": false,
+      "Registrant name": "Registrant (placeholder 08)",
+      "Job title": "Co-founder",
+      "Session registered": "AI and the changing results page",
+      "Attended": true,
+      "Sessions attended": "AI and the changing results page, Brand defence on Google",
+      "Questions asked": 0
+    },
+    {
+      "Company": "Bath Garden Centre (placeholder 09)",
+      "Domain": "placeholder-bath-garden.example",
+      "Sector": "Retail",
+      "UK HQ": true,
+      "Headcount": 60,
+      "Existing client": false,
+      "Opted out": true,
+      "Registrant name": "Registrant (placeholder 09)",
+      "Job title": "Marketing executive",
+      "Session registered": "Brand defence on Google",
+      "Attended": false
+    },
+    {
+      "Company": "Bath Tutoring Hub (placeholder 10)",
+      "Domain": "placeholder-bath-tutoring.example",
+      "Sector": "Education",
+      "UK HQ": true,
+      "Headcount": 8,
+      "Existing client": false,
+      "Opted out": false,
+      "Registrant name": "Registrant (placeholder 10)",
+      "Job title": "Founder",
+      "Session registered": "Getting more from a small ads budget",
+      "Attended": false
+    }
+  ],
+  "moneyOutcome": {
+    "Healthcare": "new patient bookings",
+    "Retail": "sales",
+    "E-commerce": "orders",
+    "Hospitality": "direct bookings",
+    "Travel": "direct bookings",
+    "Education": "enrolments",
+    "Professional services": "enquiries",
+    "Property": "enquiries",
+    "Finance": "enquiries",
+    "B2B SaaS": "enquiries",
+    "Leisure": "bookings",
+    "Home and local services": "jobs booked"
+  },
+  "proofPoints": {},
+  "proofPointsNote": "Sector -> one true, anonymised result the agency can stand behind. Supplied by the user; left empty until then (the prompt falls back to opportunity cost).",
+  "smallOffer": {
+    "Hot": {
+      "Brand defence on Google": "a 2-minute recording of who bids on their name",
+      "Getting more from a small ads budget": "a 2-minute recording of where their budget leaks",
+      "Measuring paid search properly": "a 2-minute recording of where their spend goes",
+      "AI and the changing results page": "a 2-minute recording of their main searches today"
+    },
+    "Warm": "the one slide from the session that matters most for their sector",
+    "Recording follow-up": "the recording, with the part for their sector marked"
+  },
+  "proofPointNone": "none",
+  "wordLimit": 45
+}
