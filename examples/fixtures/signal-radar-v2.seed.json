@@ -1,0 +1,271 @@
+{
+  "description": "Signal Radar v2 (self-sourcing) seed. All companies are fictional; domains use .example. Event signals are given as daysAgo and converted to dates relative to the load day.",
+  "halfLifeDays": 14,
+  "multiplier": {
+    "minSignals": 3,
+    "value": 1.25
+  },
+  "tiers": {
+    "hot": 50,
+    "warm": 25
+  },
+  "headcount": {
+    "min": 5,
+    "max": 200
+  },
+  "targetSectors": [
+    "E-commerce",
+    "Retail",
+    "Finance",
+    "B2B SaaS",
+    "Travel",
+    "Hospitality",
+    "Leisure",
+    "Education",
+    "Healthcare",
+    "Property",
+    "Professional services",
+    "Home and local services"
+  ],
+  "signals": [
+    {
+      "name": "Brand bidding",
+      "kind": "state",
+      "points": 30,
+      "angle": "competitors appearing when people search for their brand name"
+    },
+    {
+      "name": "Thin paid coverage",
+      "kind": "state",
+      "points": 20,
+      "angle": "getting more reach from a small paid search account"
+    },
+    {
+      "name": "No paid search",
+      "kind": "state",
+      "points": 10,
+      "angle": "whether paid search could bring in customers they are currently missing"
+    },
+    {
+      "name": "New leader",
+      "kind": "event",
+      "column": "New marketing leader",
+      "points": 25,
+      "angle": "a fresh look at paid media as the marketing team changes"
+    },
+    {
+      "name": "Marketing hire",
+      "kind": "event",
+      "column": "Marketing role posted",
+      "points": 20,
+      "angle": "extra paid media capacity while their team grows"
+    },
+    {
+      "name": "Ad change",
+      "kind": "event",
+      "column": "Ad change",
+      "points": 10,
+      "angle": "keeping ad copy and landing pages fresh and effective"
+    },
+    {
+      "name": "Site change",
+      "kind": "event",
+      "column": "Site change",
+      "points": 10,
+      "angle": "making sure a new website turns paid search visits into enquiries"
+    }
+  ],
+  "thinPaidKeywordsBelow": 50,
+  "rows": [
+    {
+      "Company": "Bath Kitchen Studio (placeholder 01)",
+      "Domain": "placeholder-bath-kitchens.example",
+      "Sector": "Home and local services",
+      "UK HQ": true,
+      "Headcount": 25,
+      "Source": "Company search",
+      "Existing client": false,
+      "Opted out": false,
+      "Brand bidders": 3,
+      "Main competitor": "Placeholder Kitchens Ltd",
+      "Runs Google Ads": true,
+      "Paid keywords": 30,
+      "daysAgo": {
+        "New marketing leader": 5,
+        "Hook date": 12
+      },
+      "Recent hook": "Opened a second showroom on the edge of Bath (placeholder news)",
+      "Hook source": "https://placeholder-bath-kitchens.example/news"
+    },
+    {
+      "Company": "Bath Physio Clinic (placeholder 02)",
+      "Domain": "placeholder-bath-physio.example",
+      "Sector": "Healthcare",
+      "UK HQ": true,
+      "Headcount": 12,
+      "Source": "Google Maps",
+      "Existing client": false,
+      "Opted out": false,
+      "Brand bidders": 0,
+      "Runs Google Ads": false,
+      "daysAgo": {
+        "Marketing role posted": 3
+      }
+    },
+    {
+      "Company": "Bath Boutique Hotel (placeholder 03)",
+      "Domain": "placeholder-bath-hotel.example",
+      "Sector": "Hospitality",
+      "UK HQ": true,
+      "Headcount": 40,
+      "Source": "Company search",
+      "Existing client": false,
+      "Opted out": false,
+      "Brand bidders": 2,
+      "Main competitor": "Placeholder Stays",
+      "Runs Google Ads": true,
+      "Paid keywords": 400,
+      "daysAgo": {
+        "Ad change": 20,
+        "Hook date": 8
+      },
+      "Recent hook": "Launching a winter supper club series for guests and locals (placeholder news)",
+      "Hook source": "https://placeholder-bath-hotel.example/blog"
+    },
+    {
+      "Company": "Bath Accountants (placeholder 04)",
+      "Domain": "placeholder-bath-accounts.example",
+      "Sector": "Professional services",
+      "UK HQ": true,
+      "Headcount": 60,
+      "Source": "Company search",
+      "Existing client": true,
+      "Opted out": false,
+      "Brand bidders": 1,
+      "Main competitor": "Placeholder Tax Co",
+      "Runs Google Ads": true,
+      "Paid keywords": 80,
+      "daysAgo": {}
+    },
+    {
+      "Company": "Bath Gift Shop (placeholder 05)",
+      "Domain": "placeholder-bath-gifts.example",
+      "Sector": "Retail",
+      "UK HQ": true,
+      "Headcount": 3,
+      "Source": "Google Maps",
+      "Existing client": false,
+      "Opted out": false,
+      "Brand bidders": 0,
+      "Runs Google Ads": false,
+      "daysAgo": {
+        "Site change": 2
+      }
+    },
+    {
+      "Company": "Bath Language Centre (placeholder 06)",
+      "Domain": "placeholder-bath-language.example",
+      "Sector": "Education",
+      "UK HQ": true,
+      "Headcount": 30,
+      "Source": "Company search",
+      "Existing client": false,
+      "Opted out": false,
+      "Brand bidders": 0,
+      "Runs Google Ads": true,
+      "Paid keywords": 20,
+      "daysAgo": {
+        "Site change": 40
+      }
+    },
+    {
+      "Company": "Bath Estate Lettings (placeholder 07)",
+      "Domain": "placeholder-bath-lettings.example",
+      "Sector": "Property",
+      "UK HQ": true,
+      "Headcount": 15,
+      "Source": "Google Maps",
+      "Existing client": false,
+      "Opted out": false,
+      "Brand bidders": 1,
+      "Main competitor": "Placeholder Lets",
+      "Runs Google Ads": true,
+      "Paid keywords": 10,
+      "daysAgo": {
+        "Hook date": 25
+      },
+      "Recent hook": "Shortlisted for a local lettings award (placeholder news)",
+      "Hook source": "https://placeholder-bath-lettings.example/press"
+    },
+    {
+      "Company": "Bath Software House (placeholder 08)",
+      "Domain": "placeholder-bath-software.example",
+      "Sector": "B2B SaaS",
+      "UK HQ": true,
+      "Headcount": 80,
+      "Source": "Company search",
+      "Existing client": false,
+      "Opted out": false,
+      "Brand bidders": 0,
+      "Runs Google Ads": true,
+      "Paid keywords": 600,
+      "daysAgo": {
+        "Hook date": 90
+      },
+      "Recent hook": "Rebranded its software product (placeholder news)",
+      "Hook source": "https://placeholder-bath-software.example/news"
+    },
+    {
+      "Company": "Bath County Outfitters (placeholder 09)",
+      "Domain": "placeholder-bath-outfitters.example",
+      "Sector": "Retail",
+      "UK HQ": false,
+      "Headcount": 50,
+      "Source": "Company search",
+      "Existing client": false,
+      "Opted out": false,
+      "Brand bidders": 2,
+      "Main competitor": "Placeholder Outdoor",
+      "Runs Google Ads": true,
+      "Paid keywords": 15,
+      "daysAgo": {
+        "New marketing leader": 10
+      }
+    },
+    {
+      "Company": "Bath Wine Bar (placeholder 10)",
+      "Domain": "placeholder-bath-wine.example",
+      "Sector": "Leisure",
+      "UK HQ": true,
+      "Headcount": 20,
+      "Source": "Google Maps",
+      "Existing client": false,
+      "Opted out": true,
+      "Brand bidders": 2,
+      "Main competitor": "Placeholder Bars",
+      "Runs Google Ads": false,
+      "daysAgo": {
+        "Ad change": 1
+      }
+    }
+  ],
+  "stakeholder": {
+    "newLeaderWithinDays": 90,
+    "bands": [
+      {
+        "below": 20,
+        "role": "Founder or owner"
+      },
+      {
+        "below": 50,
+        "role": "Owner or marketing manager"
+      },
+      {
+        "below": 100000,
+        "role": "Head of marketing"
+      }
+    ],
+    "newLeaderRole": "New marketing leader"
+  },
+  "hookFreshDays": 60
+}

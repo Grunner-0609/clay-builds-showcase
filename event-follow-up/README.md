@@ -23,7 +23,7 @@ flowchart LR
 
 | Step | Column type | Logic |
 |---|---|---|
-| Fit gate | Formula | Pass only if UK based, in a target sector, 5 to 200 staff, has a website, is not an existing client and has not opted out. Same rules as the Signal Radar table so the two can be merged later. |
+| Fit gate | Formula | Pass only if UK based, in a target sector, 5 to 200 staff, has a website, is not an existing client and has not opted out. Same rules as the [Signal Radar](../signal-radar/README.md) table so the two can be merged later. |
 | Engagement tier | Formula | **Hot:** attended and asked a question. **Warm:** attended. **Recording follow-up:** registered but did not attend. |
 | Main session | Formula | The first session on the agenda they attended, or the one they registered for if they did not attend. |
 | Stakeholder role | Formula | Founder or owner under 20 staff, owner or marketing manager under 50, head of marketing above that. |
